@@ -1,5 +1,8 @@
 # 🎵 EBMP - Emotion-Based Music Player
 
+<img width="1804" height="953" alt="Screenshot from 2025-12-30 16-43-20" src="https://github.com/user-attachments/assets/5e241887-3c7a-4218-8535-289cb9ba3cfd" />
+
+
 [![Python](https://img.shields.io/badge/Python-3.7%2B-blue.svg)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-2.3%2B-green.svg)](https://flask.palletsprojects.com/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.13%2B-orange.svg)](https://tensorflow.org/)
